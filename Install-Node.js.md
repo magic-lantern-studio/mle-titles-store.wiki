@@ -16,7 +16,7 @@ $ sudo apt-get install build-essential libssl-dev
 Once the prerequisite packages are installed, you can pull down the nvm installation script from the project's GitHub page. The version number may be different, but in general, you can download it with curl:
 
 ~~~~
-$ curl -sL https://raw.githubusercontent.com/creationix/nvm/v0.33.8/install.sh -o install_nvm.sh
+$ curl -sL https://raw.githubusercontent.com/creationix/nvm/v0.33.11/install.sh -o install_nvm.sh
 ~~~~
 
 And inspect the installation script with nano:
