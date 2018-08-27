@@ -1,3 +1,7 @@
+This page describes how to uninstall Node.js using NVM.
+
+The content on this page is derived from a [Digital Ocean Tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-16-04) and is not owned or copyrighted by Wizzer Works.
+
 To uninstall a version of Node.js that you have enabled using nvm, first determine whether or not the version you would like to remove is the current active version:
 
 ~~~~
