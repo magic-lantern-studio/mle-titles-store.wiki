@@ -65,19 +65,19 @@ Output
 As you can see, the newest LTS version at the time of this writing is v8.9.4. You can install that by typing:
 
 ~~~~
-nvm install 8.9.4
+$ nvm install 8.9.4
 ~~~~
 
 Usually, nvm will switch to use the most recently installed version. You can explicitly tell nvm to use the version we just downloaded by typing:
 
 ~~~~
-nvm use 8.9.4
+$ nvm use 8.9.4
 ~~~~
 
 When you install Node.js using nvm, the executable is called node. You can see the version currently being used by the shell by typing:
 
 ~~~~
-node -v
+$ node -v
 ~~~~
 
 ~~~~
