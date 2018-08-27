@@ -84,3 +84,53 @@ node -v
 Output
 v8.9.4
 ~~~~
+
+If you have multiple Node.js versions, you can see what is installed by typing:
+
+~~~~
+$ nvm ls
+~~~~
+
+If you wish to default one of the versions, you can type:
+
+~~~~
+$ nvm alias default 8.9.4
+~~~~
+
+This version will be automatically selected when a new session spawns. You can also reference it by the alias like this:
+
+~~~~
+$ nvm use default
+~~~~
+
+Each version of Node.js will keep track of its own packages and has npm available to manage these.
+
+You can have npm install packages to the Node.js project's _./node_modules_ directory by using the normal format. For example, for the express module:
+
+~~~~
+$ npm install express
+~~~~
+
+If you'd like to install it globally (making it available to the other projects using the same Node.js version), you can add the -g flag:
+
+~~~~
+$ npm install -g express
+~~~~
+
+This will install the package in:
+
+~~~~
+~/.nvm/node_version/lib/node_modules/package_name
+~~~~
+
+Installing globally will let you run the commands from the command line, but you'll have to link the package into your local sphere to require it from within a program:
+
+~~~~
+$ npm link express
+~~~~
+
+You can learn more about the options available to you with nvm by typing:
+
+~~~~
+$ nvm help
+~~~~
