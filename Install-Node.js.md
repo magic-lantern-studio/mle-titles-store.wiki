@@ -16,19 +16,19 @@ $ sudo apt-get install build-essential libssl-dev
 Once the prerequisite packages are installed, you can pull down the nvm installation script from the project's GitHub page. The version number may be different, but in general, you can download it with curl:
 
 ~~~~
-curl -sL https://raw.githubusercontent.com/creationix/nvm/v0.33.8/install.sh -o install_nvm.sh
+$ curl -sL https://raw.githubusercontent.com/creationix/nvm/v0.33.8/install.sh -o install_nvm.sh
 ~~~~
 
 And inspect the installation script with nano:
 
 ~~~~
-nano install_nvm.sh
+$ nano install_nvm.sh
 ~~~~
 
 Run the script with bash:
 
 ~~~~
-bash install_nvm.sh
+$ bash install_nvm.sh
 ~~~~
 
 It will install the software into a subdirectory of your home directory at _~/.nvm_. It will also add the necessary lines to your _~/.profile_ file to use the file.
@@ -36,7 +36,7 @@ It will install the software into a subdirectory of your home directory at _~/.n
 To gain access to the nvm functionality, you'll need to log out and log back in again, or you can source the _~/.profile_ file so that your current session knows about the changes:
 
 ~~~~
-source ~/.profile
+$ source ~/.profile
 ~~~~
 
 Now that you have nvm installed, you can install isolated Node.js versions.
@@ -44,6 +44,43 @@ Now that you have nvm installed, you can install isolated Node.js versions.
 To find out the versions of Node.js that are available for installation, you can type:
 
 ~~~~
-nvm ls-remote
+$ nvm ls-remote
 ~~~~
 
+~~~~
+Output
+...
+         v8.5.0
+         v8.6.0
+         v8.7.0
+         v8.8.0
+         v8.8.1
+         v8.9.0   
+         v8.9.1   
+         v8.9.2   
+         v8.9.3   
+->      v8.9.4   (Latest LTS: Carbon)        
+~~~~
+
+As you can see, the newest LTS version at the time of this writing is v8.9.4. You can install that by typing:
+
+~~~~
+nvm install 8.9.4
+~~~~
+
+Usually, nvm will switch to use the most recently installed version. You can explicitly tell nvm to use the version we just downloaded by typing:
+
+~~~~
+nvm use 8.9.4
+~~~~
+
+When you install Node.js using nvm, the executable is called node. You can see the version currently being used by the shell by typing:
+
+~~~~
+node -v
+~~~~
+
+~~~~
+Output
+v8.9.4
+~~~~
