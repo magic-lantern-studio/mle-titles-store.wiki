@@ -1,4 +1,4 @@
-This page describes how to install the Go Language toolchain
+This page describes how to install the Go Language (Golang) toolchain. Go is used to implement the Wizzer Works Asset Management Server (AMS).
 
 [TOC]
 
@@ -77,7 +77,7 @@ $ curl https://glide.sh/get | sh
 Glide will be installed into **$GOBIN** (i.e. _mle-stitles-store/AMS/bin/glide_)
 
 # Install gin
-Gin is a HTTP web framework written in Go (Golang).
+Gin is a HTTP web framework written in Go.
 * Resources: https://github.com/gin-gonic/gin):
 
 Download and install gin by doing:
