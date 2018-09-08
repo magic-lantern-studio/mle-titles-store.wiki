@@ -77,8 +77,10 @@ $ curl https://glide.sh/get | sh
 Glide will be installed into **$GOBIN** (i.e. _mle-stitles-store/AMS/bin/glide_)
 
 # Install gin
-Download and install gin-gonic (see https://github.com/gin-gonic/gin):
+Gin is a HTTP web framework written in Go (Golang).
+* Resources: https://github.com/gin-gonic/gin):
 
+Download and install gin by doing:
 ~~~~
 $ go get -u github.com/gin-gonic/gin
 ~~~~
