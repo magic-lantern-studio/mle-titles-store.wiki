@@ -6,7 +6,7 @@ This page describes how to install the Go Language toolchain
 
 * General Go Documentation: https://golang.org/doc/
 * Installation Instructions: https://golang.org/doc/install
-* Current Linux Distribution: go1.10.3.linux-amd64.tar.gz
+* Current Linux Distribution: _go1.10.3.linux-amd64.tar.gz_
 
 # Install Go
 
