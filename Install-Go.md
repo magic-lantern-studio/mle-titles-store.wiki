@@ -4,9 +4,9 @@ This page describes how to install the Go Language toolchain
 
 # Resources
 
-General Go Documentation: https://golang.org/doc/
-Installation Instructions: https://golang.org/doc/install
-Current Linux Distribution: go1.10.3.linux-amd64.tar.gz
+* General Go Documentation: https://golang.org/doc/
+* Installation Instructions: https://golang.org/doc/install
+* Current Linux Distribution: go1.10.3.linux-amd64.tar.gz
 
 ## Install Go
 
@@ -30,11 +30,13 @@ Create your workspace directory, _$HOME/go_. (If you'd like to use a different d
 
 Next, make the directory _src/hello_ inside your workspace, and in that directory create a file named _hello.go_ that looks like:
 
-`package main`
+~~~~
+package main
 
-`import "fmt"`
+import "fmt"
 
-`func main() { fmt.Printf("hello, world\n") }`
+func main() { fmt.Printf("hello, world\n") }
+~~~~
 
 Then build it with the go compiler:
 
@@ -53,3 +55,34 @@ hello, world
 If you see the "_hello, world_" message then your Go installation is working.
 
 You can run "_go install_" to install the binary into your workspace's bin directory or "_go clean -i_" to remove it.
+
+## Download and Install Glide
+
+Glide is a package management system for Go.
+* Resources: https://glide.sh/
+
+## Install Glide
+To install glide, do the following:
+
+~~~~
+$ mkdir mle-titles-store/AMS
+$ export GOPATH=mle-titles-store/AMS
+$ mkdir mle-titles-store/AMS/bin
+$ export GOBIN=mle-titles-store/AMS/bin
+$ export PATH=$GOBIN:$PATH
+$ cd $GOPATH
+$ curl https://glide.sh/get | sh
+~~~~
+
+Glide will be installed into **$GOBIN** (i.e. _mle-stitles-store/AMS/bin/glide_)
+
+## Go IDEs
+The following IDEs have been investigated for supporting programming in Go.
+
+### Visual Studio Code
+* Download: https://code.visualstudio.com/
+* Installation Instructions: https://code.visualstudio.com/docs/setup/linux
+Add Go extension: Launch VS Code Quick Open (Ctrl+P), paste the following command, and press enter
+ext install ms-vscode.Go
+
+See attached file, ams-go.sh, for a shell script that can be used to start up Visual Studio Code targeting mle-studio-store AMS Go Workspace.
