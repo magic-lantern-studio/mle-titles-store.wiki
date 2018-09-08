@@ -76,6 +76,13 @@ $ curl https://glide.sh/get | sh
 
 Glide will be installed into **$GOBIN** (i.e. _mle-stitles-store/AMS/bin/glide_)
 
+# Install gin
+Download and install gin-gonic (see https://github.com/gin-gonic/gin):
+
+~~~~
+$ go get -u github.com/gin-gonic/gin
+~~~~
+
 # Go IDEs
 The following IDEs have been investigated for supporting programming in Go.
 
