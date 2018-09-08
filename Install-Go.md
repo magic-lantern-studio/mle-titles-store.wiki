@@ -8,7 +8,7 @@ This page describes how to install the Go Language toolchain
 * Installation Instructions: https://golang.org/doc/install
 * Current Linux Distribution: go1.10.3.linux-amd64.tar.gz
 
-## Install Go
+# Install Go
 
 Extract the tar package into _/usr/local_, creating a Go tree in _/usr/local/go_. For example:
 
@@ -56,7 +56,7 @@ If you see the "_hello, world_" message then your Go installation is working.
 
 You can run "_go install_" to install the binary into your workspace's bin directory or "_go clean -i_" to remove it.
 
-## Download and Install Glide
+# Download and Install Glide
 
 Glide is a package management system for Go.
 * Resources: https://glide.sh/
@@ -66,9 +66,9 @@ To install glide, do the following:
 
 ~~~~
 $ mkdir mle-titles-store/AMS
-$ export GOPATH=mle-titles-store/AMS
+$ export GOPATH=`pwd`/mle-titles-store/AMS
 $ mkdir mle-titles-store/AMS/bin
-$ export GOBIN=mle-titles-store/AMS/bin
+$ export GOBIN=`pwd`/mle-titles-store/AMS/bin
 $ export PATH=$GOBIN:$PATH
 $ cd $GOPATH
 $ curl https://glide.sh/get | sh
@@ -76,10 +76,10 @@ $ curl https://glide.sh/get | sh
 
 Glide will be installed into **$GOBIN** (i.e. _mle-stitles-store/AMS/bin/glide_)
 
-## Go IDEs
+# Go IDEs
 The following IDEs have been investigated for supporting programming in Go.
 
-### Visual Studio Code
+## Visual Studio Code
 * Download: https://code.visualstudio.com/
 * Installation Instructions: https://code.visualstudio.com/docs/setup/linux
 Add Go extension: Launch VS Code Quick Open (Ctrl+P), paste the following command, and press enter
