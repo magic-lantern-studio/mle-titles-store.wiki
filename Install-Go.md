@@ -1,6 +1,11 @@
 This page describes how to install the Go Language (Golang) toolchain. Go is used to implement the Wizzer Works Asset Management Server (AMS).
 
-[TOC]
+## Table of Contents
+* [Resources](#resources)
+* [Dependencies](#dependencies)
+* [Download Go](#download-go)
+* [Install Go](#install-go)
+  * [Test Installation](#test-installation)
 
 # Resources
 
