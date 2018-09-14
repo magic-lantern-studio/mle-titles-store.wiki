@@ -8,6 +8,14 @@ This page describes how to install the Go Language (Golang) toolchain. Go is use
 * Installation Instructions: https://golang.org/doc/install
 * Current Linux Distribution: _go1.11.linux-amd64.tar.gz_
 
+# Dependencies
+
+These instructions have the following package dependencies:
+
+~~~~
+$ sudo apt-get install git curl
+~~~~
+
 # Download Go
 
 The Go toolchain may be downloaded from https://golang.org/dl/.
