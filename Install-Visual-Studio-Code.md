@@ -1,6 +1,6 @@
 This page describes how to install Microsoft's Visual Studio Code for Go application development.
 
-# Downlaoad and Install VsCode
+# Downlaoad and Install VSCode
 
 Use the following links to download and install Visual Studio Code on the Ubuntu Linux platform.
 
