@@ -9,6 +9,8 @@ Use the following links to download and install Visual Studio Code on the Ubuntu
 
 # Add the Go Language Extension
 
+Use the Quick Open command (from within VSCode), to install the Go language extension.
+
 * Launch VS Code Quick Open (Ctrl+P), paste the following command, and press enter
 ~~~~
 ext install ms-vscode.Go
